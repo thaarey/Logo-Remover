@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "brands": [
+    "PINARELLO",
+    "CANNONDALE",
+    "MERIDA",
+    "ELITEWHEELS",
+    "ELITE WHEELS",
+    "DT SWISS",
+    "GOODYEAR",
+    "PIRELLI",
+    "HUTCHINSON",
+    "SHIMANO",
+    "SRAM",
+    "FSA",
+    "MOST",
+    "ZIPP",
+    "RITCHEY",
+    "NEWBOLER",
+    "GARMIN",
+    "MAGENE",
+    "TOPEAK"
+  ],
+  "models": [
+    "TOPSTONE",
+    "X1",
+    "ONDA",
+    "G540db",
+    "EAGLE",
+    "P7",
+    "SECTOR",
+    "GRX",
+    "AXS",
+    "GX",
+    "X01",
+    "105",
+    "1 HOUR CHILLING"
+  ]
+}

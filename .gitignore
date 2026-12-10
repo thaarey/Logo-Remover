@@ -1,0 +1,63 @@
+# Python environments, caches, and build artifacts
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.spec
+
+# Local image datasets and generated results
+input/
+output/
+review/
+test_images/
+debug/
+logs/
+Detection Review/
+Ready Results/
+Logo Remover/
+
+# RAW photographs
+*.dng
+*.DNG
+*.cr2
+*.cr3
+*.nef
+*.arw
+*.raf
+*.orf
+*.rw2
+
+# Downloaded models; keep only the editable text configuration
+models/*
+!models/.gitkeep
+!models/bicycle_brands.json
+
+# Temporary files and logs
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+Thumbs.db
+Desktop.ini
+
+# Local credentials and secrets
+.env
+.env.*
+!.env.example
+secrets/
+credentials.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer

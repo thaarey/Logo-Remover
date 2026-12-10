@@ -1,0 +1,1 @@
+"""Text-pixel mask generation."""
